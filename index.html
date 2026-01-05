@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduFin - Edukasi Keuangan Mahasiswa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="logo">EduFin</div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">Tentang</a></li>
+    <li><a href="#events">Event</a></li>
+    <li><a href="#contact">Kontak</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="overlay"></div>
+  <div class="hero-text">
+    <h1>Selamat Datang di EduFin</h1>
+    <p>Meningkatkan literasi keuangan mahasiswa secara cerdas dan bijak.</p>
+    <a href="#events" class="btn">Lihat Event</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+  <h2>Tentang Kami</h2>
+
+  <p>
+    <strong>EduFin (Education Finance)</strong> adalah komunitas edukasi keuangan
+    yang berfokus pada peningkatan literasi keuangan mahasiswa dan generasi muda.
+    Kami hadir untuk membantu mahasiswa memahami dan mengelola keuangan secara
+    cerdas, bijak, dan bertanggung jawab di tengah tantangan finansial modern.
+  </p>
+
+  <p>
+    EduFin menjadi ruang belajar dan kolaborasi bagi mahasiswa yang ingin
+    memahami keuangan secara praktis dan aplikatif, mulai dari pengelolaan uang
+    saku, penyusunan anggaran, perencanaan keuangan, hingga pengenalan investasi
+    dasar.
+  </p>
+
+  <p>
+    Melalui berbagai kegiatan seperti seminar, workshop, diskusi interaktif,
+    serta konten edukatif digital, EduFin berkomitmen untuk menghadirkan edukasi
+    keuangan yang mudah dipahami, relevan dengan kehidupan mahasiswa, dan
+    berdampak positif bagi masa depan finansial.
+  </p>
+
+  <h3>🎥 Video Penjelasan EduFin</h3>
+  <p>
+    Untuk memahami lebih lanjut tentang visi, misi, dan kegiatan EduFin, silakan
+    tonton video penjelasan berikut:
+  </p>
+
+ <div class="video-container">
+  <iframe
+    src="https://www.youtube.com/embed/a81bXkES-gg"
+    title="Video Edukasi Keuangan EduFin"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+  </iframe>
+</div>
+
+</section>
+
+
+<!-- EVENT -->
+<section id="events" class="event-section">
+  <h2>📅 Event EduFin</h2>
+  <p class="event-desc">Kegiatan edukatif untuk meningkatkan literasi keuangan mahasiswa.</p>
+  <div id="eventList" class="event-list"></div>
+</section>
+
+<!-- FORM PENDAFTARAN -->
+<section id="contact" class="form-section">
+  <h2>📝 Form Pendaftaran Event</h2>
+  <form id="daftarForm">
+    <label>Nama Lengkap</label>
+    <input type="text" id="nama" required>
+
+    <label>Email</label>
+    <input type="email" id="email" required>
+
+    <label>Event yang Dipilih</label>
+    <input type="text" id="eventDipilih" readonly>
+
+    <button type="submit">Daftar Sekarang</button>
+  </form>
+  <p id="pesanSukses"></p>
+</section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
